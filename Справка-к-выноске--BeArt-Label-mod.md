@@ -106,4 +106,5 @@ i=i+1 : param_temp_out_t[i] = "%id%" !Шаблон строки
 
 parameters param_temp_out = param_temp_out_t
 ```
+# Список изменений (начиная с версии 27)
 
