@@ -63,6 +63,14 @@
 
 Также не отображаются нулевые толщины.
 
+### Скрытие слоёв с различным типом (Отделка/Другое/Ядро)
+
+Выноска позволяет скрывать слои в зависимости от их типов, а также в зависимости от настроек вида
+
+![](https://github.com/kuvbur/gdl_bibl/blob/master/wiki/label/pict16.png)
+
+![](https://github.com/kuvbur/gdl_bibl/blob/master/wiki/label/pict17.png)
+
 ## Режим “Параметры”
 
 ![](https://github.com/kuvbur/gdl_bibl/blob/master/wiki/label/pict9.png)
