@@ -107,7 +107,7 @@
 `%mdesc%` | Описание материала | `%описание%` , `%BuildingMaterialProperties/Building Material Description%` |
 `%mman%` | Производитель материала | `%производитель%` , `%BuildingMaterialProperties/Building Material Manufacturer%` |
 `%mname%` | Имя материала | `%наименование%` , `%BuildingMaterialProperties/Building Material Name%` |
-`%mden%` | Плотность материала | `%плотность%` , `%BuildingMaterialProperties/Building Material Density%` |
+`%mden%` | Плотность материала, кг/м³ | `%плотность%` , `%BuildingMaterialProperties/Building Material Density%` |
 `%mFill%` | Штриховка сечения материала |  |
 `%fFill%` | Штриховка поверхности материала |  |
 `%sFill%` | Штриховка (и для материала и для объектов) | `%штриховка%` |
@@ -118,6 +118,7 @@
 `%m_id%` | ID модуля |  |
 `%f_id%` | ID полный |  |
 `%comp_name%` | Имя многослойной конструкции |  |
+`%mthcond%` | Коэффициент теплопроводности из свойств строительного материала, Вт/(м·К) |  `%BuildingMaterialProperties/Building Material Thermal Conductivity%`|
 
 # Системные настройки
 
